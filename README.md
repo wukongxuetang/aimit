@@ -2,7 +2,7 @@
 ![image](https://github.com/wukongxuetang/aimit/blob/main/logo.png)
 Make a professional light gun at the lowest cost and pay less or no IQ tax! ! ! ! ! ! ! ! If you question the professionalism of this project, you can leave a message to raise your doubts ! 用最低的成本制作专业光枪，少交或者不交智商税！ 如果你质疑该项目的专业度，可以留言提出质疑点，并提出市面上已有方案在绝对定位算法和光斑追踪上技术优越性！
 
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/product.png）
 ## 项目简介
 本项目是基于esp32s3强大的内核处理能力以及DVP驱动能力，蓝牙hid以及原生usb接口，通过高帧速摄像头模组的采集（120fps）处理（89fps），自建双光斑防丢点定位以及四点唯一标码算法。对识别光斑进行绝对定位算法处理后，实现蓝牙鼠标手柄以及有线手柄的驱动，适配windows系统，mac系统，安卓系统的鼠标驱动，方便直接在系统中进行鼠标类游戏操作。
 并在上面基础上，利用T宝上最容易获得的材料制作一把不错的游戏光枪，用于游戏的操作测试。
@@ -33,13 +33,11 @@ Make a professional light gun at the lowest cost and pay less or no IQ tax! ! ! 
     
 ## 硬件与原理图
  1，摄像头模组14*22mm（去掉定位桩，实际大小14mm*14mm，0.5mmfpc18p）
- 
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/sensor.png）
  这个模组还比较小，自带m12镜头，对大屏幕和投影画面都是友好的，不会出现捕捉不到的情况
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/sensorSize.png）
 2，摄像头模组引脚定义
-
-
-
+![image](https://github.com/wukongxuetang/aimit/blob/main/images/sensor fpc.png）
 3，esp32s3与摄像头模组的连接
 esp32s3主控板使用esp32s3-mini-1u，或esp32s3-wroom-1u N4R2版本，这两个版本使用的主芯片为esp32s3FH4R2，自带4M flash和2M PSRAM,项目中正好够用
 esp32s3模组               摄像头模组
@@ -72,66 +70,45 @@ GPIO42         TAB或者配置为手柄功能键
 
 4，参考成品模组（根据选购的枪体进行主控板设计，也可以使用最小主控板方案）
 最小主控板（引出6个按键，前面4个，背面2个，引出后座力继电器控制接口，可以自己扩展）
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/board.png）
 
 ## 组装流程
 1，枪壳的前面正好可以嵌入摄像头，A,如果是外部固定，模组带有两个固定桩，在前面圆的轮廓中间需要开两个槽，底部开14mm圆孔或者根据排线座子开方孔，方便从外面直接固定摄像头，B,如果是内部嵌入，底部开14mm圆孔就可以从里面把摄像头推出来（内部有塑料固定立柱之类的可能要剪掉）
-
-
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/header.jpg）
 2，摄像头与排线连接主控板后从枪壳中间已有的位置布置好
-
-
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/putin.jpg）
 3，将控制板嵌入枪体的效果
-
-
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/init.jpg）
 4，摄像头与控制板嵌入后枪体的效果
-
-
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/front.jpg）
 5，两节18650电池盒嵌入枪体给主控板供电
-
-
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/10860.jpg）
 6，在电脑，电视屏幕上边沿（下边缘也可以）布置两个850nm的定位灯，并测量屏幕的长宽尺寸（不用怀疑，该项目与分辨率无关，是自适应的。屏幕小分辨率高，dpi密度大，电视和投影画面大分辨率对应后dpi并不高）
 市面上不都是4个光点的吗？那么请问你考虑过200寸屏幕和整面墙的打靶游戏吗，固件中自创的双点定位技术，就算丢一个点也没有问题，并能给出距离，旋转角，坐标
 支持市面上4个光点的模式吗？两个点的方案都没有问题，当然可以了，串口发指令就可以切换了，除了双点光枪模式，四点光枪模式，还支持投影四点定位模式，头追模式
-
-
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/2led.jpg）
 7，通电后，用手机搜索热点aimitSpot1234567形式,后面数字不同，密码：wkxt0329，登陆后，浏览器进入192.168.4.1配置页面，可以看到摄像头回传的画面，然后根据内部参数进行设置，详细配置手册会在附件中另外提供
-
-
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/webserver.jpg）
 8，如果是使用蓝牙鼠标键盘模式，（上面页面中开启ble键鼠），电脑右下角蓝牙图标，选择添加蓝牙设备
-
-
-
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/ble.png）
+  ![image](https://github.com/wukongxuetang/aimit/blob/main/images/add.png）
 没错，此时你已经可以控制鼠标了，只有游戏嘛，鼠标能玩的都可以玩
 如果你更高了内置驱动为蓝牙触控屏模式，或者蓝牙手柄模式，可以在下面地址进行效果测试
 安卓设备也支持，但安卓模式下是自动适配成触控屏模式的，其他模式无效。
 http://www.wukongxuetang.com/hidtest.html
-
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/test.png）
 
 ## 配套购买链接
 1，摄像头模组购买连接
 https://item.taobao.com/item.htm?id=1105410139758&skuId=6332225454648
-
- 
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/sensor.jpg）
 
 2-1，ESP32-S3-WROOM-1U N4R2版本购买连接(切记是N4R2版本)
 不是其他版本不行，是目前放出的固件支持这个最低配置的版本，高版本比如N16R8之类使用的PSRAM不同，固件没有放出。如果你有这方面需求，比如测试通过，想以产品方式对外销售，可联系商业合作，可提供代烧录服务。
 https://s.taobao.com/search?page=1&q=ESP32-S3-WROOM-1U%20N4R2&tab=all
-
- 
-
-2-2，如果你不想自己制作也可以直接购买（最小主控板，方便各种嵌入）
+如果你不想自己制作也可以直接购买（最小主控板，方便各种嵌入）
 https://item.taobao.com/item.htm?id=1106601282698
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/wireLess.png）
 
 3，FPC18P购买连接
 https://s.taobao.com/search?page=1&q=0.5mm%20fpc1​​8p%20%E7%BF%BB%E7%9B%96%E4%B8%8B%E6%8E%A5&tab=all
@@ -154,7 +131,7 @@ https://s.taobao.com/search?page=1&q=18650%E7%94%B5%E6%B1%A0%E7%9B%92%202%E8%8A%
 * 主控板没有加入锂电池充放电部分，项目中可自己添加，或者直接购买5v锂电池充放电模块
 * 可能会有测试出没有发现的bug，如果遇到请反馈（当然不一定是bug，算是留言会解答）
 * 可扫描加入以下QQ群（aimit交互），群号1072591368，谢绝骚扰
-
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/qq.jpg）
 
 ## 其他
 项目为CC BY-NC-SA 4.0开发协议，打板请预留AIMIT标识，项目未经商用许可，不可商用**
