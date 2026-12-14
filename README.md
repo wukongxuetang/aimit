@@ -95,7 +95,7 @@ https://item.taobao.com/item.htm?id=1105410139758&skuId=6332225454648
 
 2，最小主控板
 https://item.taobao.com/item.htm?id=1106601282698
- ![image](https://github.com/wukongxuetang/aimit/blob/main/images/wireLess.png)
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/board.png)
 
 3，FPC18P购买连接
 https://s.taobao.com/search?page=1&q=0.5mm%20fpc1​​8p%20%E7%BF%BB%E7%9B%96%E4%B8%8B%E6%8E%A5&tab=all
