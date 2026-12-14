@@ -38,31 +38,7 @@ Make a professional light gun at the lowest cost and pay less or no IQ tax! ! ! 
  这个模组还比较小，自带m12镜头，对大屏幕和投影画面都是友好的，不会出现捕捉不到的情况
  ![image](https://github.com/wukongxuetang/aimit/blob/main/images/sensorSize.png)
  
-2，摄像头模组引脚定义
-![image](https://github.com/wukongxuetang/aimit/blob/main/images/sensorfpc.png)
-
-3，esp32s3与摄像头模组的连接
-esp32s3主控板使用esp32s3-mini-1u，或esp32s3-wroom-1u N4R2版本，这两个版本使用的主芯片为esp32s3FH4R2
-
-esp32s3模组               摄像头模组
-GPIO1-----------------------SCL
-GPIO2-----------------------SDA
-GPIO4-----------------------XCLK
-GPIO5-----------------------Y9
-GPIO6-----------------------Y8
-GPIO7-----------------------Y7
-GPIO8-----------------------Y6
-GPIO9-----------------------Y5
-GPIO10----------------------Y4
-GPIO11----------------------Y3
-GPIO12----------------------Y2
-GPIO13----------------------HREF
-GPIO14----------------------VSYNC
-GPIO15----------------------PCLK
-GPIO16----------------------RESET
-GPIO17----------------------PWDN
-
-其他功能按键对应
+2，其他功能按键对应
 GPIO21         输出，接继电器控制伸缩电磁铁实现后座力
 GPIO38         连接ws2812幻彩灯
 GPIO0          烧录接口，并作为左键使用
@@ -72,9 +48,9 @@ GPIO40         ENTER或者配置为手柄功能键
 GPIO41         Z键或者配置为手柄功能键
 GPIO42         TAB或者配置为手柄功能键
 
-4，参考成品模组（根据选购的枪体进行主控板设计，也可以使用最小主控板方案）
+3，成品模组（最小主控板方案）
 最小主控板（引出6个按键，前面4个，背面2个，引出后座力继电器控制接口，可以自己扩展）
- ![image](https://github.com/wukongxuetang/aimit/blob/main/images/board.png)
+ ![image](https://github.com/wukongxuetang/aimit/blob/main/images/module.png)
 
 ## 组装流程
 1，枪壳的前面正好可以嵌入摄像头，A,如果是外部固定，模组带有两个固定桩，在前面圆的轮廓中间需要开两个槽，底部开14mm圆孔或者根据排线座子开方孔，方便从外面直接固定摄像头，B,如果是内部嵌入，底部开14mm圆孔就可以从里面把摄像头推出来（内部有塑料固定立柱之类的可能要剪掉）
@@ -117,33 +93,24 @@ http://www.wukongxuetang.com/hidtest.html
 https://item.taobao.com/item.htm?id=1105410139758&skuId=6332225454648
  ![image](https://github.com/wukongxuetang/aimit/blob/main/images/sensor.jpg)
 
-2，自己制作时使用ESP32-S3-WROOM-1U N4R2版本购买连接(切记是N4R2版本)
-不是其他版本不行，是目前放出的固件支持这个最低配置的版本，高版本比如N16R8之类使用的PSRAM不同，固件没有放出。如果你有这方面需求，比如测试通过，想以产品方式对外销售，可联系商业合作，可提供代烧录服务。
-https://s.taobao.com/search?page=1&q=ESP32-S3-WROOM-1U%20N4R2&tab=all
-
-3，如果你不想自己制作也可以直接购买（最小主控板，方便各种嵌入）
+2，最小主控板
 https://item.taobao.com/item.htm?id=1106601282698
  ![image](https://github.com/wukongxuetang/aimit/blob/main/images/wireLess.png)
 
-4，FPC18P购买连接
+3，FPC18P购买连接
 https://s.taobao.com/search?page=1&q=0.5mm%20fpc1​​8p%20%E7%BF%BB%E7%9B%96%E4%B8%8B%E6%8E%A5&tab=all
 
-5，光枪diy用的外壳
+4，光枪diy用的外壳
 https://s.taobao.com/search?page=1&q=switch2%E4%BD%93%E6%84%9F%E6%9E%AA
 
-6，电池盒购买连接
+5，电池盒购买连接
 https://s.taobao.com/search?page=1&q=18650%E7%94%B5%E6%B1%A0%E7%9B%92%202%E8%8A%82
-
-## 软件代码
-主控固件(https://github.com/wukongxuetang/aimit)
-如页面中固件还没有提供，请等待修复（项目逐步完善中）
-烧录方式参考内部说明（常见es32s3 bin文件烧录方式）
 
 ## 注意事项
 * esp32cam项目中摄像头帧速不足以实现上面的效果（采集延时问题）此项目模组为工业相机bayer格式
 * fpc线蓝色部分在上面，排线触点在下面插入排座后固定
 * 硬件方案开源，但考虑一些不良人因素，固件闭源
-* 主控板没有加入锂电池充放电部分，项目中可自己添加，或者直接购买5v锂电池充放电模块
+* 主控板没有加入锂电池充放电部分，项目中可自己购买5v锂电池充放电模块
 * 可能会有测试出没有发现的bug，如果遇到请反馈（当然不一定是bug，算是留言会解答）
 * 可扫描加入以下QQ群（aimit交互），群号1072591368，谢绝骚扰
  ![image](https://github.com/wukongxuetang/aimit/blob/main/images/qq.jpg)
